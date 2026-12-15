@@ -1,0 +1,57 @@
+# Public inputs (GEO). The notebook downloads these into data/raw/.
+# URLs follow GEO's standard path pattern; sha256 values are not recorded here.
+files:
+  GSE150910_series_matrix.txt.gz:
+    cohort: GSE150910
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE150nnn/GSE150910/matrix/GSE150910_series_matrix.txt.gz
+  GSE150910_gene-level_count_file.csv.gz:
+    cohort: GSE150910
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE150nnn/GSE150910/suppl/GSE150910_gene-level_count_file.csv.gz
+  GSE175457_series_matrix.txt.gz:
+    cohort: GSE175457
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE175nnn/GSE175457/matrix/GSE175457_series_matrix.txt.gz
+  GSE175457_geo_sysbio_rnaseq_data.txt.gz:
+    cohort: GSE175457
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE175nnn/GSE175457/suppl/GSE175457_geo_sysbio_rnaseq_data.txt.gz
+  GSE92592_series_matrix.txt.gz:
+    cohort: GSE92592
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92592/matrix/GSE92592_series_matrix.txt.gz
+  GSE92592_gene.counts.txt.gz:
+    cohort: GSE92592
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92592/suppl/GSE92592_gene.counts.txt.gz
+  GSE134692_series_matrix.txt.gz:
+    cohort: GSE134692
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE134nnn/GSE134692/matrix/GSE134692_series_matrix.txt.gz
+  GSE134692_raw_counts.txt.gz:
+    cohort: GSE134692
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE134nnn/GSE134692/suppl/GSE134692_raw_counts.txt.gz
+  GSE213001_series_matrix.txt.gz:
+    cohort: GSE213001
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE213nnn/GSE213001/matrix/GSE213001_series_matrix.txt.gz
+  GSE213001_Entrez-IDs-Lung-IPF-GRCh38-p12-raw_counts.csv.gz:
+    cohort: GSE213001
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE213nnn/GSE213001/suppl/GSE213001_Entrez-IDs-Lung-IPF-GRCh38-p12-raw_counts.csv.gz
+  GSE231693_series_matrix.txt.gz:
+    cohort: GSE231693
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE231nnn/GSE231693/matrix/GSE231693_series_matrix.txt.gz
+  GSE231693_count.tsv.gz:
+    cohort: GSE231693
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE231nnn/GSE231693/suppl/GSE231693_count.tsv.gz
+  GSE173355_series_matrix.txt.gz:
+    cohort: GSE173355
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE173nnn/GSE173355/matrix/GSE173355_series_matrix.txt.gz
+  GSE173355_PolyA_Counts.txt.gz:
+    cohort: GSE173355
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE173nnn/GSE173355/suppl/GSE173355_PolyA_Counts.txt.gz
+  GSE52463_series_matrix.txt.gz:
+    cohort: GSE52463
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE52nnn/GSE52463/matrix/GSE52463_series_matrix.txt.gz
+  GSE52463_genes.txt.gz:
+    cohort: GSE52463
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE52nnn/GSE52463/suppl/GSE52463_genes.txt.gz
+  GSE199152_series_matrix.txt.gz:
+    cohort: GSE199152
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE199nnn/GSE199152/matrix/GSE199152_series_matrix.txt.gz
+  GSE199152_GeneCount.tsv.gz:
+    cohort: GSE199152
+    url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE199nnn/GSE199152/suppl/GSE199152_GeneCount.tsv.gz

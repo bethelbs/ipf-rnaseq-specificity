@@ -1,0 +1,34 @@
+[workspace]
+name = "ipf-rnaseq-specificity"
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-arm64", "osx-64"]
+
+[dependencies]
+python = "3.12.*"
+numpy = "*"
+pandas = "*"
+scipy = "*"
+scikit-learn = "*"
+xgboost = "*"
+matplotlib = "*"
+pyyaml = "*"
+requests = "*"
+joblib = "*"
+statsmodels = "*"
+shap = "*"
+jupyter = "*"
+nbconvert = "*"
+ipykernel = "*"
+nbformat = "*"
+
+[pypi-dependencies]
+pydeseq2 = "*"
+
+[tasks]
+# Full analysis (Steps 1-25); downloads GEO data into data/raw and writes results/
+notebook = "python scripts/run_notebook.py"
+reproduce = { depends-on = ["notebook"] }
+permutation = "python scripts/permutation_baselines.py data/raw/GSE150910_gene-level_count_file.csv.gz results/tables/metadata_GSE150910.csv results/tables/permutation_baselines_standalone --n-perm 200"
+
+# Stand-alone label-permutation null and baselines (about 17 min at 200 shuffles)
+permutation = "python scripts/permutation_baselines.py data/raw/GSE150910_gene-level_count_file.csv.gz results/tables/metadata_GSE150910.csv results/tables/permutation_baselines --n-perm 200"

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "ipf-rnaseq-specificity: disease specificity and performance of RNA-seq machine learning models for idiopathic pulmonary fibrosis"
+abstract: "Code and results for a study of whether machine learning models trained on lung RNA-seq to separate idiopathic pulmonary fibrosis (IPF) from controls are specific to IPF, or also label chronic hypersensitivity pneumonitis (CHP) as IPF. Uses eight public GEO cohorts (GSE150910, GSE175457, GSE92592, GSE134692, GSE213001, GSE231693, GSE173355, GSE52463)."
+type: software
+authors:
+  - family-names: Kumar
+    given-names: Arvind
+  - family-names: Sisay
+    given-names: Bethel
+repository-code: "https://github.com/bethelbs/ipf-rnaseq-specificity"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-15
+keywords:
+  - idiopathic pulmonary fibrosis
+  - chronic hypersensitivity pneumonitis
+  - RNA-seq
+  - machine learning
+  - disease specificity
+  - reproducible research

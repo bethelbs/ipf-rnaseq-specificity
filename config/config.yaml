@@ -1,0 +1,27 @@
+project:
+  name: ipf-rnaseq-specificity
+  version: 1.0.0
+seeds:
+  split: 20260916        # 80:20 split, donor-grouped folds, permutation check
+  notebook: 20261129     # notebook SEED
+paths:
+  raw: data/raw
+  results: results
+  figures: results/figures
+  tables: results/tables
+  models: results/models
+cohorts:
+  training_pool: [GSE150910, GSE175457]
+  external: [GSE92592, GSE134692, GSE213001, GSE231693, GSE173355, GSE52463]
+  duplicate_calibration_only: [GSE199152]
+  chp_evaluation_only: GSE150910
+preprocess:
+  shared_genes: 11092
+  transform: log2(CPM+1), z-score within cohort
+models:
+  anova_top_k: [25, 50, 100, 200]
+  names: [elasticnet, svm, rf, xgb]
+permutation:
+  n_perm: 200
+  folds: 5
+  top_k: 200
