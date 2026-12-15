@@ -30,5 +30,3 @@ notebook = "python scripts/run_notebook.py"
 reproduce = { depends-on = ["notebook"] }
 permutation = "python scripts/permutation_baselines.py data/raw/GSE150910_gene-level_count_file.csv.gz results/tables/metadata_GSE150910.csv results/tables/permutation_baselines_standalone --n-perm 200"
 
-# Stand-alone label-permutation null and baselines (about 17 min at 200 shuffles)
-permutation = "python scripts/permutation_baselines.py data/raw/GSE150910_gene-level_count_file.csv.gz results/tables/metadata_GSE150910.csv results/tables/permutation_baselines --n-perm 200"
