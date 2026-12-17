@@ -1,4 +1,4 @@
-# ipf-rnaseq-specificity
+# IPF-rnaseq-specificity
 
 Are lung RNA-seq classifiers for idiopathic pulmonary fibrosis (IPF) specific to IPF? Four models (Elastic-Net, linear SVM, random forest, XGBoost) are trained to separate IPF from control and then tested on chronic hypersensitivity pneumonitis (CHP) samples they never saw.
 
